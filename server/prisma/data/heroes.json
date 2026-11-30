@@ -1,0 +1,442 @@
+[
+ {
+  "gameId": 1,
+  "className": "hero_inferno",
+  "name": "Infernus",
+  "heroType": "mystic",
+  "complexity": 1,
+  "roleEn": "Lights up enemies and watches them burn",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_card.webp",
+  "colorHex": "#ff462d"
+ },
+ {
+  "gameId": 2,
+  "className": "hero_gigawatt",
+  "name": "Seven",
+  "heroType": "mystic",
+  "complexity": 1,
+  "roleEn": "Electrocutes crowds of enemies",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
+  "colorHex": "#ed953c"
+ },
+ {
+  "gameId": 3,
+  "className": "hero_hornet",
+  "name": "Vindicta",
+  "heroType": "marksman",
+  "complexity": 1,
+  "roleEn": "Snipes the unsuspecting",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_card.webp",
+  "colorHex": "#9ccdec"
+ },
+ {
+  "gameId": 4,
+  "className": "hero_ghost",
+  "name": "Lady Geist",
+  "heroType": "mystic",
+  "complexity": 2,
+  "roleEn": "Sacrifices health then drains it back",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
+  "colorHex": "#098959"
+ },
+ {
+  "gameId": 6,
+  "className": "hero_atlas",
+  "name": "Abrams",
+  "heroType": "brawler",
+  "complexity": 1,
+  "roleEn": "Charges into close combat",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp",
+  "colorHex": "#2092ae"
+ },
+ {
+  "gameId": 7,
+  "className": "hero_wraith",
+  "name": "Wraith",
+  "heroType": "marksman",
+  "complexity": 1,
+  "roleEn": "Melts isolated targets",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_card.webp",
+  "colorHex": "#944d78"
+ },
+ {
+  "gameId": 8,
+  "className": "hero_forge",
+  "name": "McGinnis",
+  "heroType": "mystic",
+  "complexity": 1,
+  "roleEn": "Controls the battle with combat turrets",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp",
+  "colorHex": "#46689b"
+ },
+ {
+  "gameId": 10,
+  "className": "hero_chrono",
+  "name": "Paradox",
+  "heroType": "marksman",
+  "complexity": 3,
+  "roleEn": "Manipulates Space and Time",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
+  "colorHex": "#983952"
+ },
+ {
+  "gameId": 11,
+  "className": "hero_dynamo",
+  "name": "Dynamo",
+  "heroType": "healer",
+  "complexity": 2,
+  "roleEn": "Locks down the enemy team",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp",
+  "colorHex": "#cfb945"
+ },
+ {
+  "gameId": 12,
+  "className": "hero_kelvin",
+  "name": "Kelvin",
+  "heroType": "healer",
+  "complexity": 2,
+  "roleEn": "Freezes enemies in their tracks",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+  "colorHex": "#74abbc"
+ },
+ {
+  "gameId": 13,
+  "className": "hero_haze",
+  "name": "Haze",
+  "heroType": "assassin",
+  "complexity": 1,
+  "roleEn": "Sneaks in and sprays bullets",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
+  "colorHex": "#ac6133"
+ },
+ {
+  "gameId": 14,
+  "className": "hero_astro",
+  "name": "Holliday",
+  "heroType": "marksman",
+  "complexity": 3,
+  "roleEn": "Bounces about dispensing trick shots",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_card.webp",
+  "colorHex": "#8e4c31"
+ },
+ {
+  "gameId": 15,
+  "className": "hero_bebop",
+  "name": "Bebop",
+  "heroType": "brawler",
+  "complexity": 2,
+  "roleEn": "Hooks an enemy for a knockout combo",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_card.webp",
+  "colorHex": "#9f4734"
+ },
+ {
+  "gameId": 16,
+  "className": "hero_nano",
+  "name": "Calico",
+  "heroType": "assassin",
+  "complexity": 2,
+  "roleEn": "Wreaks havoc from the sidelines",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_card.webp",
+  "colorHex": "#620fd6"
+ },
+ {
+  "gameId": 17,
+  "className": "hero_orion",
+  "name": "Grey Talon",
+  "heroType": "mystic",
+  "complexity": 2,
+  "roleEn": "Delivers long range skill-shots",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_card.webp",
+  "colorHex": "#5eb083"
+ },
+ {
+  "gameId": 18,
+  "className": "hero_krill",
+  "name": "Mo & Krill",
+  "heroType": "brawler",
+  "complexity": 3,
+  "roleEn": "Burrows underneath his enemies",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_card.webp",
+  "colorHex": "#684b85"
+ },
+ {
+  "gameId": 19,
+  "className": "hero_shiv",
+  "name": "Shiv",
+  "heroType": "brawler",
+  "complexity": 3,
+  "roleEn": "Bleeds out foes, then goes in for a kill",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+  "colorHex": "#a43c87"
+ },
+ {
+  "gameId": 20,
+  "className": "hero_tengu",
+  "name": "Ivy",
+  "heroType": "healer",
+  "complexity": 3,
+  "roleEn": "Sets up a power duo with a lucky ally",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp",
+  "colorHex": "#b373d9"
+ },
+ {
+  "gameId": 25,
+  "className": "hero_warden",
+  "name": "Warden",
+  "heroType": "brawler",
+  "complexity": 2,
+  "roleEn": "Weakens his enemies and chases them down",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_card.webp",
+  "colorHex": "#556178"
+ },
+ {
+  "gameId": 27,
+  "className": "hero_yamato",
+  "name": "Yamato",
+  "heroType": "assassin",
+  "complexity": 3,
+  "roleEn": "Delivers charged attacks with finesse",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_card.webp",
+  "colorHex": "#6e9080"
+ },
+ {
+  "gameId": 31,
+  "className": "hero_lash",
+  "name": "Lash",
+  "heroType": "assassin",
+  "complexity": 3,
+  "roleEn": "Dives down to stomp his foes",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_card.webp",
+  "colorHex": "#424b56"
+ },
+ {
+  "gameId": 35,
+  "className": "hero_viscous",
+  "name": "Viscous",
+  "heroType": "brawler",
+  "complexity": 2,
+  "roleEn": "Rolls around deflecting bullets",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
+  "colorHex": "#88c363"
+ },
+ {
+  "gameId": 50,
+  "className": "hero_synth",
+  "name": "Pocket",
+  "heroType": "assassin",
+  "complexity": 2,
+  "roleEn": "Infiltrates and disrupts the backline",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
+  "colorHex": "#545f95"
+ },
+ {
+  "gameId": 52,
+  "className": "hero_mirage",
+  "name": "Mirage",
+  "heroType": "assassin",
+  "complexity": 2,
+  "roleEn": "Times his shots and catches fleeing targets",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
+  "colorHex": "#84673c"
+ },
+ {
+  "gameId": 58,
+  "className": "hero_viper",
+  "name": "Vyper",
+  "heroType": "assassin",
+  "complexity": 1,
+  "roleEn": "Slither in and assassinate enemies",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_card.webp",
+  "colorHex": "#b373d9"
+ },
+ {
+  "gameId": 60,
+  "className": "hero_magician",
+  "name": "Sinclair",
+  "heroType": "mystic",
+  "complexity": 4,
+  "roleEn": "Misdirect and hex enemies",
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
+  "colorHex": "#ed953c"
+ },
+ {
+  "gameId": 63,
+  "className": "hero_vampirebat",
+  "name": "Mina",
+  "heroType": "mystic",
+  "complexity": 3,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
+  "colorHex": "#983952"
+ },
+ {
+  "gameId": 64,
+  "className": "hero_drifter",
+  "name": "Drifter",
+  "heroType": "assassin",
+  "complexity": 3,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp",
+  "colorHex": "#a43c87"
+ },
+ {
+  "gameId": 65,
+  "className": "hero_priest",
+  "name": "Venator",
+  "heroType": "marksman",
+  "complexity": 2,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
+  "colorHex": "#556178"
+ },
+ {
+  "gameId": 66,
+  "className": "hero_frank",
+  "name": "Victor",
+  "heroType": "brawler",
+  "complexity": 2,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
+  "colorHex": "#556178"
+ },
+ {
+  "gameId": 67,
+  "className": "hero_bookworm",
+  "name": "Paige",
+  "heroType": "healer",
+  "complexity": 1,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
+  "colorHex": "#9ccdec"
+ },
+ {
+  "gameId": 69,
+  "className": "hero_doorman",
+  "name": "The Doorman",
+  "heroType": "mystic",
+  "complexity": 1,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
+  "colorHex": "#9ccdec"
+ },
+ {
+  "gameId": 72,
+  "className": "hero_punkgoat",
+  "name": "Billy",
+  "heroType": "brawler",
+  "complexity": 3,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_card.webp",
+  "colorHex": "#a43c87"
+ },
+ {
+  "gameId": 76,
+  "className": "hero_necro",
+  "name": "Graves",
+  "heroType": "mystic",
+  "complexity": 2,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
+  "colorHex": "#983952"
+ },
+ {
+  "gameId": 77,
+  "className": "hero_fencer",
+  "name": "Apollo",
+  "heroType": "assassin",
+  "complexity": 2,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_card.webp",
+  "colorHex": "#ff3333"
+ },
+ {
+  "gameId": 78,
+  "className": "hero_deadpack",
+  "name": "Deadman Danny",
+  "heroType": "marksman",
+  "complexity": 2,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_card.webp",
+  "colorHex": "#983952"
+ },
+ {
+  "gameId": 79,
+  "className": "hero_familiar",
+  "name": "Rem",
+  "heroType": "healer",
+  "complexity": 3,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
+  "colorHex": "#983952"
+ },
+ {
+  "gameId": 80,
+  "className": "hero_werewolf",
+  "name": "Silver",
+  "heroType": "brawler",
+  "complexity": 1,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
+  "colorHex": "#9ccdec"
+ },
+ {
+  "gameId": 81,
+  "className": "hero_unicorn",
+  "name": "Celeste",
+  "heroType": "mystic",
+  "complexity": 2,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_card.webp",
+  "colorHex": "#983952"
+ },
+ {
+  "gameId": 84,
+  "className": "hero_ratking",
+  "name": "Rat King",
+  "heroType": "brawler",
+  "complexity": 3,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
+  "colorHex": "#684b85"
+ },
+ {
+  "gameId": 85,
+  "className": "hero_chessmaster",
+  "name": "Solomon",
+  "heroType": "mystic",
+  "complexity": 1,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
+  "colorHex": "#9ccdec"
+ },
+ {
+  "gameId": 87,
+  "className": "hero_nurse",
+  "name": "Nurse Harrow",
+  "heroType": "healer",
+  "complexity": 1,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_card.webp",
+  "colorHex": "#9ccdec"
+ },
+ {
+  "gameId": 86,
+  "className": "hero_artist",
+  "name": "Violet",
+  "heroType": "mystic",
+  "complexity": 1,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_card.webp",
+  "colorHex": "#9ccdec"
+ },
+ {
+  "gameId": 88,
+  "className": "hero_baba",
+  "name": "Baba",
+  "heroType": "mystic",
+  "complexity": 1,
+  "roleEn": null,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
+  "colorHex": "#46689b"
+ }
+]

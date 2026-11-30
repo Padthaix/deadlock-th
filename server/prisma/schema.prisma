@@ -1,0 +1,146 @@
+// Deadlock TH Patch — Prisma schema
+// ฐานข้อมูลแพตช์โน้ต Deadlock ภาษาไทย สำหรับชุมชนผู้เล่นชาวไทย
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "cjs"
+}
+
+// URL ของฐานข้อมูลตั้งค่าไว้ใน prisma.config.ts (อ่านจาก .env)
+datasource db {
+  provider = "postgresql"
+}
+
+/// ประเภทของการเปลี่ยนแปลง
+enum ChangeType {
+  BUFF // เก่งขึ้น
+  NERF // อ่อนลง
+  CHANGE // ปรับเปลี่ยน (ไม่ชัดว่าดีขึ้นหรือแย่ลง)
+  FIX // แก้บั๊ก
+  NEW // ของใหม่
+}
+
+/// หมวดของการเปลี่ยนแปลง
+enum ChangeCategory {
+  GENERAL // ระบบทั่วไป / แมพ
+  HERO // ฮีโร่
+  ITEM // ไอเทม
+}
+
+/// ช่องไอเทมในร้านค้า
+enum ItemSlot {
+  WEAPON
+  VITALITY
+  SPIRIT
+}
+
+/// สถานะของแพตช์
+enum PatchStatus {
+  DRAFT // ร่าง ยังแปลไม่เสร็จ
+  PUBLISHED // เผยแพร่แล้ว
+}
+
+/// สถานะของคำแปลที่ผู้ใช้เสนอเข้ามา
+enum SuggestionStatus {
+  PENDING // รอผู้ดูแลตรวจ
+  APPROVED // อนุมัติแล้ว (คำแปลถูกนำไปใช้)
+  REJECTED // ไม่อนุมัติ
+}
+
+/// ฮีโร่ในเกม (ข้อมูลตั้งต้นจาก Deadlock API)
+model Hero {
+  id         Int      @id @default(autoincrement())
+  gameId     Int      @unique
+  className  String   @unique @db.VarChar(60)
+  name       String   @unique @db.VarChar(60)
+  heroType   String?  @db.VarChar(30)
+  complexity Int      @default(1)
+  roleEn     String?  @db.VarChar(200)
+  imageUrl   String?  @db.VarChar(300)
+  colorHex   String   @default("#888888") @db.VarChar(7)
+  createdAt  DateTime @default(now())
+
+  changes Change[]
+
+  @@map("heroes")
+}
+
+/// ไอเทมในร้านค้า (ข้อมูลตั้งต้นจาก Deadlock API)
+model Item {
+  id        Int      @id @default(autoincrement())
+  className String   @unique @db.VarChar(80)
+  name      String   @unique @db.VarChar(80)
+  slot      ItemSlot
+  tier      Int
+  cost      Int
+  imageUrl  String?  @db.VarChar(300)
+  createdAt DateTime @default(now())
+
+  changes Change[]
+
+  @@map("items")
+}
+
+/// แพตช์โน้ตหนึ่งฉบับ (ข้อมูลหลักที่ทำ CRUD)
+model Patch {
+  id          Int         @id @default(autoincrement())
+  title       String      @db.VarChar(150)
+  publishedAt DateTime
+  sourceUrl   String?     @unique @db.VarChar(300)
+  summaryTh   String?     @db.Text
+  status      PatchStatus @default(DRAFT)
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  changes Change[]
+
+  @@index([publishedAt])
+  @@map("patches")
+}
+
+/// บรรทัดการเปลี่ยนแปลง 1 บรรทัดในแพตช์ (ต้นฉบับ + คำแปลไทย)
+model Change {
+  id                Int            @id @default(autoincrement())
+  category          ChangeCategory @default(GENERAL)
+  changeType        ChangeType     @default(CHANGE)
+  textEn            String         @db.Text
+  textTh            String?        @db.Text
+  /// true = คำแปลมาจากระบบแปลอัตโนมัติ, false = คนแปล/ผู้ดูแลแก้แล้ว
+  machineTranslated Boolean        @default(false)
+  sortOrder         Int            @default(0)
+  createdAt         DateTime       @default(now())
+  updatedAt         DateTime       @updatedAt
+
+  patchId Int
+  patch   Patch @relation(fields: [patchId], references: [id], onDelete: Cascade)
+  heroId  Int?
+  hero    Hero? @relation(fields: [heroId], references: [id], onDelete: SetNull)
+  itemId  Int?
+  item    Item? @relation(fields: [itemId], references: [id], onDelete: SetNull)
+
+  suggestions Suggestion[]
+
+  @@index([patchId, sortOrder])
+  @@index([heroId])
+  @@index([itemId])
+  @@map("changes")
+}
+
+/// คำแปลที่ผู้ใช้เสนอ ต้องรอผู้ดูแลอนุมัติก่อนจึงจะแทนที่คำแปลในบรรทัดนั้น
+model Suggestion {
+  id         Int              @id @default(autoincrement())
+  textTh     String           @db.Text
+  authorName String           @db.VarChar(40)
+  note       String?          @db.VarChar(300)
+  status     SuggestionStatus @default(PENDING)
+  createdAt  DateTime         @default(now())
+  reviewedAt DateTime?
+
+  changeId Int
+  change   Change @relation(fields: [changeId], references: [id], onDelete: Cascade)
+
+  @@index([status, createdAt])
+  @@index([changeId])
+  @@map("suggestions")
+}

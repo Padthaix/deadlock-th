@@ -1,0 +1,15 @@
+node_modules
+dist
+.pgdata
+server/src/generated
+
+# ไฟล์ตั้งค่าที่มีรหัสผู้ดูแล ห้ามขึ้น git (dev.mjs สร้างให้เองตอนรัน)
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea

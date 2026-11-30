@@ -1,0 +1,1250 @@
+[
+ {
+  "className": "clip_size",
+  "name": "Extended Magazine",
+  "slot": "WEAPON",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp"
+ },
+ {
+  "className": "non_player_bonus",
+  "name": "Monster Rounds",
+  "slot": "WEAPON",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/monster_rounds.webp"
+ },
+ {
+  "className": "non_player_bonus_sacrifice",
+  "name": "Cultist Sacrifice",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp"
+ },
+ {
+  "className": "chain_lightning",
+  "name": "Tesla Bullets",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/tesla_bullets.webp"
+ },
+ {
+  "className": "capacitor",
+  "name": "Capacitor",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/capacitor.webp"
+ },
+ {
+  "className": "hollow_point_rounds",
+  "name": "Hollow Point",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hollow_point.webp"
+ },
+ {
+  "className": "pristine_emblem",
+  "name": "Opening Rounds",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp"
+ },
+ {
+  "className": "high_velocity_mag",
+  "name": "High-Velocity Rounds",
+  "slot": "WEAPON",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp"
+ },
+ {
+  "className": "lifestrike_gauntlets",
+  "name": "Melee Lifesteal",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp"
+ },
+ {
+  "className": "melee_rebuttal",
+  "name": "Rebuttal",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rebuttal.webp"
+ },
+ {
+  "className": "counterspell",
+  "name": "Counterspell",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/counterspell.webp"
+ },
+ {
+  "className": "weighted_shots",
+  "name": "Weighted Shots",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weighted_shots.webp"
+ },
+ {
+  "className": "close_range",
+  "name": "Close Quarters",
+  "slot": "WEAPON",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp"
+ },
+ {
+  "className": "long_range",
+  "name": "Long Range",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp"
+ },
+ {
+  "className": "slowing_bullets",
+  "name": "Slowing Bullets",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/slowing_bullets.webp"
+ },
+ {
+  "className": "inhibitor",
+  "name": "Inhibitor",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/inhibitor.webp"
+ },
+ {
+  "className": "tech_defense_shredders",
+  "name": "Spirit Shredder",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spirit_shredder_bullets.webp"
+ },
+ {
+  "className": "dps_aura",
+  "name": "Heroic Aura",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/heroic_aura.webp"
+ },
+ {
+  "className": "targeted_silence",
+  "name": "Silence Wave",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/silence_glyph.webp"
+ },
+ {
+  "className": "proc_silence",
+  "name": "Silencer",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/silencer.webp"
+ },
+ {
+  "className": "berserker",
+  "name": "Berserker",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp"
+ },
+ {
+  "className": "fervor",
+  "name": "Frenzy",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/frenzy.webp"
+ },
+ {
+  "className": "siphon_bullets",
+  "name": "Siphon Bullets",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp"
+ },
+ {
+  "className": "headshot_booster",
+  "name": "Headshot Booster",
+  "slot": "WEAPON",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp"
+ },
+ {
+  "className": "headshot_booster2",
+  "name": "Weakening Headshot",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weakening_headshot.webp"
+ },
+ {
+  "className": "sharpshooter",
+  "name": "Sharpshooter",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp"
+ },
+ {
+  "className": "headhunter",
+  "name": "Headhunter",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp"
+ },
+ {
+  "className": "spellslinger_headshots",
+  "name": "Spirit Rend",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spellslinger_headshots.webp"
+ },
+ {
+  "className": "banshee_slugs",
+  "name": "Crippling Headshot",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crippling_headshot.webp"
+ },
+ {
+  "className": "crackshot",
+  "name": "Mystic Shot",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/mystic_shot.webp"
+ },
+ {
+  "className": "critshot",
+  "name": "Lucky Shot",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/lucky_shot.webp"
+ },
+ {
+  "className": "close_quarter_combat",
+  "name": "Point Blank",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp"
+ },
+ {
+  "className": "toxic_bullets",
+  "name": "Toxic Bullets",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/toxic_bullets.webp"
+ },
+ {
+  "className": "ricochet",
+  "name": "Ricochet",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/ricochet.webp"
+ },
+ {
+  "className": "health",
+  "name": "Extra Health",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp"
+ },
+ {
+  "className": "vampire",
+  "name": "Bullet Lifesteal",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp"
+ },
+ {
+  "className": "debuff_reducer",
+  "name": "Debuff Reducer",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/debuff_reducer.webp"
+ },
+ {
+  "className": "reduce_debuff_duration",
+  "name": "Dispel Magic",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/debuff_remover.webp"
+ },
+ {
+  "className": "tech_purge",
+  "name": "Spirit Resilience",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_resilience.webp"
+ },
+ {
+  "className": "improved_bullet_armor",
+  "name": "Bullet Resilience",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_resilience.webp"
+ },
+ {
+  "className": "metal_skin",
+  "name": "Metal Skin",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/metal_skin.webp"
+ },
+ {
+  "className": "healing_booster",
+  "name": "Healing Booster",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp"
+ },
+ {
+  "className": "chonky",
+  "name": "Fortitude",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp"
+ },
+ {
+  "className": "damage_recycler",
+  "name": "Leech",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp"
+ },
+ {
+  "className": "sprint_booster",
+  "name": "Sprint Boots",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp"
+ },
+ {
+  "className": "trophy_collector",
+  "name": "Trophy Collector",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp"
+ },
+ {
+  "className": "cardio_calibrator",
+  "name": "Enduring Speed",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp"
+ },
+ {
+  "className": "superior_stamina",
+  "name": "Stamina Mastery",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp"
+ },
+ {
+  "className": "rapid_rounds",
+  "name": "Rapid Rounds",
+  "slot": "WEAPON",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp"
+ },
+ {
+  "className": "improved_stamina",
+  "name": "Extra Stamina",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp"
+ },
+ {
+  "className": "bullet_armor_reduction_aura",
+  "name": "Hunter's Aura",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp"
+ },
+ {
+  "className": "grit",
+  "name": "Grit",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp"
+ },
+ {
+  "className": "weapon_shielding",
+  "name": "Weapon Shielding",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/weapon_shielding.webp"
+ },
+ {
+  "className": "spirit_bubble",
+  "name": "Spirit Shielding",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_shielding.webp"
+ },
+ {
+  "className": "regenerating_bullet_shield",
+  "name": "Battle Vest",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp"
+ },
+ {
+  "className": "magic_shield",
+  "name": "Enchanter's Emblem",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp"
+ },
+ {
+  "className": "improved_spirit",
+  "name": "Extra Spirit",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp"
+ },
+ {
+  "className": "mystic_regeneration",
+  "name": "Mystic Regeneration",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp"
+ },
+ {
+  "className": "soaring_spirit",
+  "name": "Improved Spirit",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp"
+ },
+ {
+  "className": "tech_overflow",
+  "name": "Spiritual Overflow",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp"
+ },
+ {
+  "className": "return_fire",
+  "name": "Return Fire",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/return_fire.webp"
+ },
+ {
+  "className": "tech_range",
+  "name": "Greater Expansion",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp"
+ },
+ {
+  "className": "magic_reach",
+  "name": "Mystic Expansion",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp"
+ },
+ {
+  "className": "extra_charge",
+  "name": "Extra Charge",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp"
+ },
+ {
+  "className": "health_stealing_magic",
+  "name": "Spirit Lifesteal",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp"
+ },
+ {
+  "className": "bullet_resist_shredder",
+  "name": "Bullet Resist Shredder",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/bullet_resist_shredder.webp"
+ },
+ {
+  "className": "mystic_reverb",
+  "name": "Mystic Reverb",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reverb.webp"
+ },
+ {
+  "className": "magic_burst",
+  "name": "Mystic Burst",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp"
+ },
+ {
+  "className": "magic_shock",
+  "name": "Tankbuster",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp"
+ },
+ {
+  "className": "magic_vulnerability",
+  "name": "Mystic Vulnerability",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp"
+ },
+ {
+  "className": "healbane",
+  "name": "Healbane",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp"
+ },
+ {
+  "className": "magic_slow",
+  "name": "Mystic Slow",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp"
+ },
+ {
+  "className": "escalating_exposure",
+  "name": "Escalating Exposure",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp"
+ },
+ {
+  "className": "rapid_recharge",
+  "name": "Rapid Recharge",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp"
+ },
+ {
+  "className": "magic_tempo",
+  "name": "Compress Cooldown",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp"
+ },
+ {
+  "className": "cooldown_reduction",
+  "name": "Superior Cooldown",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp"
+ },
+ {
+  "className": "transcendent_cooldown",
+  "name": "Transcendent Cooldown",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp"
+ },
+ {
+  "className": "containment",
+  "name": "Slowing Hex",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/slowing_hex.webp"
+ },
+ {
+  "className": "spirit_sap",
+  "name": "Spirit Sap",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_sap.webp"
+ },
+ {
+  "className": "focus_lens",
+  "name": "Focus Lens",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/focus_lens.webp"
+ },
+ {
+  "className": "withering_whip",
+  "name": "Rusted Barrel",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rusted_barrel.webp"
+ },
+ {
+  "className": "greater_withering_whip",
+  "name": "Disarming Hex",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/disarming_hex.webp"
+ },
+ {
+  "className": "rescue_beam",
+  "name": "Rescue Beam",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rescue_beam.webp"
+ },
+ {
+  "className": "rupture",
+  "name": "Decay",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/decay.webp"
+ },
+ {
+  "className": "discord",
+  "name": "Scourge",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/scourge.webp"
+ },
+ {
+  "className": "target_stun",
+  "name": "Knockdown",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/knockdown.webp"
+ },
+ {
+  "className": "phantom_strike",
+  "name": "Phantom Strike",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/phantom_strike.webp"
+ },
+ {
+  "className": "warp_stone",
+  "name": "Warp Stone",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/warp_stone.webp"
+ },
+ {
+  "className": "aoe_root",
+  "name": "Vortex Web",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/vortex_web.webp"
+ },
+ {
+  "className": "ability_refresher",
+  "name": "Refresher",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/refresher.webp"
+ },
+ {
+  "className": "ability_power_shard",
+  "name": "Echo Shard",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/echo_shard.webp"
+ },
+ {
+  "className": "tech_damage_pulse",
+  "name": "Torment Pulse",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp"
+ },
+ {
+  "className": "cheat_death",
+  "name": "Cheat Death",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/cheat_death.webp"
+ },
+ {
+  "className": "cloaking_device_active",
+  "name": "Shadow Weave",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/shadow_weave.webp"
+ },
+ {
+  "className": "rocket_booster",
+  "name": "Majestic Leap",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/majestic_leap.webp"
+ },
+ {
+  "className": "health_nova",
+  "name": "Healing Nova",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_nova.webp"
+ },
+ {
+  "className": "restorative_locket",
+  "name": "Restorative Locket",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/restorative_locket.webp"
+ },
+ {
+  "className": "health_stimpak",
+  "name": "Healing Rite",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_rite.webp"
+ },
+ {
+  "className": "infuser",
+  "name": "Infuser",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/infuser.webp"
+ },
+ {
+  "className": "guardian_ward",
+  "name": "Guardian Ward",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/guardian_ward.webp"
+ },
+ {
+  "className": "divine_barrier",
+  "name": "Divine Barrier",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/divine_barrier.webp"
+ },
+ {
+  "className": "thermal_detonator",
+  "name": "Alchemical Fire",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_fire.webp"
+ },
+ {
+  "className": "blood_tribute",
+  "name": "Blood Tribute",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/blood_tribute.webp"
+ },
+ {
+  "className": "fleetfoot_boots",
+  "name": "Fleetfoot",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/fleetfoot.webp"
+ },
+ {
+  "className": "kinetic_sash",
+  "name": "Kinetic Dash",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/kinetic_dash.webp"
+ },
+ {
+  "className": "arcane_surge",
+  "name": "Arcane Surge",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arcane_surge.webp"
+ },
+ {
+  "className": "unstoppable",
+  "name": "Unstoppable",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/unstoppable.webp"
+ },
+ {
+  "className": "colossus",
+  "name": "Colossus",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/colossus.webp"
+ },
+ {
+  "className": "cold_front",
+  "name": "Cold Front",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/cold_front.webp"
+ },
+ {
+  "className": "arctic_blast",
+  "name": "Arctic Blast",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arctic_blast.webp"
+ },
+ {
+  "className": "self_bubble",
+  "name": "Ethereal Shift",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/ethereal_shift.webp"
+ },
+ {
+  "className": "glitch",
+  "name": "Cursed Relic",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/curse.webp"
+ },
+ {
+  "className": "arcane_extension",
+  "name": "Duration Extender",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp"
+ },
+ {
+  "className": "imbued_duration_extender",
+  "name": "Superior Duration",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp"
+ },
+ {
+  "className": "glass_cannon",
+  "name": "Glass Cannon",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/glass_cannon.webp"
+ },
+ {
+  "className": "fury_trance",
+  "name": "Fury Trance",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fury_trance.webp"
+ },
+ {
+  "className": "surging_power",
+  "name": "Vampiric Burst",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp"
+ },
+ {
+  "className": "boxing_glove",
+  "name": "Lifestrike",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp"
+ },
+ {
+  "className": "acolytes_glove",
+  "name": "Spirit Strike",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp"
+ },
+ {
+  "className": "spirit_snatch",
+  "name": "Spirit Snatch",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp"
+ },
+ {
+  "className": "melee_charge",
+  "name": "Melee Charge",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp"
+ },
+ {
+  "className": "crushing_fists",
+  "name": "Crushing Fists",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp"
+ },
+ {
+  "className": "diviners_kevlar",
+  "name": "Diviner's Kevlar",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/diviners_kevlar.webp"
+ },
+ {
+  "className": "resonant_healing",
+  "name": "Radiant Regeneration",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp"
+ },
+ {
+  "className": "boundless_spirit",
+  "name": "Boundless Spirit",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp"
+ },
+ {
+  "className": "burst_fire",
+  "name": "Burst Fire",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp"
+ },
+ {
+  "className": "endurance",
+  "name": "Extra Regen",
+  "slot": "VITALITY",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp"
+ },
+ {
+  "className": "magic_storm",
+  "name": "Surge of Power",
+  "slot": "SPIRIT",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/surge_of_power.webp"
+ },
+ {
+  "className": "suppressor",
+  "name": "Suppressor",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/suppressor.webp"
+ },
+ {
+  "className": "quick_silver",
+  "name": "Quicksilver Reload",
+  "slot": "SPIRIT",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp"
+ },
+ {
+  "className": "ethereal_bullets",
+  "name": "Mercurial Magnum",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mercurial_magnum.webp"
+ },
+ {
+  "className": "intensifying_clip",
+  "name": "Intensifying Magazine",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/intensifying_magazine.webp"
+ },
+ {
+  "className": "reinforcing_casings",
+  "name": "Escalating Resilience",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/escalating_resilience.webp"
+ },
+ {
+  "className": "blitz_bullets",
+  "name": "Swift Striker",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp"
+ },
+ {
+  "className": "veil_walker",
+  "name": "Veil Walker",
+  "slot": "VITALITY",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/veil_walker.webp"
+ },
+ {
+  "className": "vex_barrier",
+  "name": "Reactive Barrier",
+  "slot": "VITALITY",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/reactive_barrier.webp"
+ },
+ {
+  "className": "auto_cleanse",
+  "name": "Indomitable",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/indomitable.webp"
+ },
+ {
+  "className": "medic_bullets",
+  "name": "Restorative Shot",
+  "slot": "WEAPON",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp"
+ },
+ {
+  "className": "titan_round",
+  "name": "Titanic Magazine",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp"
+ },
+ {
+  "className": "split_shot",
+  "name": "Split Shot",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp"
+ },
+ {
+  "className": "active_reload",
+  "name": "Active Reload",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/active_reload.webp"
+ },
+ {
+  "className": "magic_carpet",
+  "name": "Magic Carpet",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/magic_carpet.webp"
+ },
+ {
+  "className": "spirit_burn",
+  "name": "Spirit Burn",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp"
+ },
+ {
+  "className": "ultimate_burst",
+  "name": "Lightning Scroll",
+  "slot": "SPIRIT",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/lightning_scroll.webp"
+ },
+ {
+  "className": "absorbing_armor",
+  "name": "Witchmail",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/witchmail.webp"
+ },
+ {
+  "className": "healbuff",
+  "name": "Healing Tempo",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_tempo.webp"
+ },
+ {
+  "className": "aprounds",
+  "name": "Armor Piercer",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/armor_piercing_rounds.webp"
+ },
+ {
+  "className": "deflecting_armor",
+  "name": "Plated Armor",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/plated_armor.webp"
+ },
+ {
+  "className": "spellbreaker",
+  "name": "Spellbreaker",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spellbreaker.webp"
+ },
+ {
+  "className": "juggernaut",
+  "name": "Juggernaut",
+  "slot": "VITALITY",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/juggernaut.webp"
+ },
+ {
+  "className": "enchanted_holsters",
+  "name": "Spellslinger",
+  "slot": "WEAPON",
+  "tier": 4,
+  "cost": 6400,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spell_slinger.webp"
+ },
+ {
+  "className": "weapon_backstabber",
+  "name": "Stalker",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/backstabber.webp"
+ },
+ {
+  "className": "express_shot",
+  "name": "Express Shot",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp"
+ },
+ {
+  "className": "bulletshredimbue",
+  "name": "Ballistic Enchantment",
+  "slot": "WEAPON",
+  "tier": 3,
+  "cost": 3200,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp"
+ },
+ {
+  "className": "rechargingbullets",
+  "name": "Recharging Rush",
+  "slot": "WEAPON",
+  "tier": 2,
+  "cost": 1600,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp"
+ },
+ {
+  "className": "goose_egg",
+  "name": "Golden Goose Egg",
+  "slot": "SPIRIT",
+  "tier": 1,
+  "cost": 800,
+  "imageUrl": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/goose_egg.webp"
+ }
+]

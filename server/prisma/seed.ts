@@ -74,7 +74,12 @@ async function main() {
 
   console.log("📜 seed แพตช์ + คำแปลไทย...");
   let lineCount = 0;
+  // รันซ้ำได้: ข้ามแพตช์ที่มีอยู่แล้ว (ตอน deploy จะ seed ทุกครั้งที่เปิด server)
+  const existing = new Set(
+    (await prisma.patch.findMany({ select: { sourceUrl: true } })).map((p) => p.sourceUrl),
+  );
   for (const p of patches as PatchSeed[]) {
+    if (existing.has(p.sourceUrl)) continue;
     await prisma.patch.create({
       data: {
         title: p.title,
